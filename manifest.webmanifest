@@ -1,6 +1,8 @@
 {
+  "id": "./",
   "name": "Compiti",
   "short_name": "Compiti",
+  "description": "La giornata scelta: la cosa di oggi, le altre scelte, gli impegni.",
   "lang": "it",
   "start_url": "./",
   "scope": "./",

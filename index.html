@@ -9,33 +9,26 @@
   <meta name="robots" content="noindex">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
   <meta name="apple-mobile-web-app-title" content="Compiti">
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="icon" href="icona-192.png">
   <link rel="apple-touch-icon" href="icona-180.png">
   <title>Compiti</title>
-  <link rel="stylesheet" href="stile.css">
+  <link rel="stylesheet" href="telefono.css">
+  <script type="module" src="telefono.js"></script>
 </head>
 <body>
-  <header class="testata">
-    <h1 id="titolo-vista">Compiti</h1>
-    <button id="ricarica" class="tasto-testo" type="button">Aggiorna</button>
-  </header>
+  <main id="schermo" tabindex="-1"><noscript><p class="vuoto">Questa pagina ha bisogno di JavaScript.</p></noscript></main>
+  <footer id="piede" class="piede"></footer>
 
-  <main id="vista" tabindex="-1"></main>
-
-  <button id="nuovo" class="aggiungi" type="button" aria-label="Aggiungi una cosa da fare">+</button>
-
-  <nav class="barra" aria-label="Viste">
-    <a href="#oggi" data-vista="oggi">Oggi</a>
-    <a href="#altri" data-vista="altri">Aspetta altri</a>
-    <a href="#progetti" data-vista="progetti">Progetti</a>
-    <a href="#parcheggio" data-vista="parcheggio">Lì per ora</a>
+  <nav class="barra" aria-label="Schermate">
+    <a href="#oggi" data-schermo="oggi">Oggi</a>
+    <a href="#progetti" data-schermo="progetti">Progetti</a>
   </nav>
 
-  <div id="foglio" class="foglio" hidden></div>
+  <dialog id="voce" class="foglio-basso" aria-label="La voce"></dialog>
+  <dialog id="scegli" class="foglio-pieno" aria-label="Scegli per oggi"></dialog>
   <div id="avviso" class="avviso" role="status" aria-live="polite" hidden></div>
-
-  <script type="module" src="app.js"></script>
 </body>
 </html>
